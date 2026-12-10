@@ -2,7 +2,7 @@
 
 **Hazırlayan:** Yasin Uzun (241130012)  
 **Ders:** Web Programlama Dönem Sonu Projesi  
-**Canlı Site:** https://kullaniciadi.github.io/gunluk-hedef/
+**Canlı Site:** https://justyasinnn.github.io/gunluk-hedef/
 
 ## Proje Amacı
 Günlük görev ve hedefleri kategorilere göre (Ders, Kişisel, Sağlık) yönetmek, arama ve filtreleme yapmak, tamamlanan görevleri arşivlemek, tahmini odak süresi hesaplamak ve verileri tarayıcıda (`localStorage`) saklamak amacıyla geliştirilmiş çok sayfalı ve mobil uyumlu web uygulamasıdır.
@@ -20,7 +20,7 @@ Günlük görev ve hedefleri kategorilere göre (Ders, Kişisel, Sağlık) yöne
 - `iletisim.html`: JavaScript doğrulamalı geri bildirim formu
 
 ## Ekran Görüntüleri
-![Masaüstü Görünümü](images/proje.png)
+![Masaüstü Görünümü](images/proje1.png)
 ![Mobil Görünümü](images/proje2.png)
 
 ## Kısa Vaka Çalışması (Ne İstedim, Hangi Zorlukla Karşılaştım, Nasıl Çözdüm)
