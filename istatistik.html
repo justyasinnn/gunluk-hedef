@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Günlük Hedef | İstatistik</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">Günlük Hedef</a>
+      <nav aria-label="Ana Menü">
+        <ul class="nav-list">
+          <li><a href="index.html">Görevler</a></li>
+          <li><a href="tamamlananlar.html">Tamamlananlar</a></li>
+          <li><a href="istatistik.html" class="active">İstatistik</a></li>
+          <li><a href="hakkinda.html">Hakkında</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <button type="button" id="tema-btn" class="tema-btn">Koyu Mod</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h1>Kategori ve Odak İstatistikleri</h1>
+      <p class="alt-aciklama">Mevcut görevlerin kategorilere göre dağılımı ve tahmini çalışma süresi.</p>
+
+      <div class="istatistik-grid">
+        <div class="istatistik-kutu">
+          <span>Ders Görevleri</span>
+          <strong id="stat-ders">0</strong>
+        </div>
+        <div class="istatistik-kutu">
+          <span>Kişisel Görevler</span>
+          <strong id="stat-kisisel">0</strong>
+        </div>
+        <div class="istatistik-kutu">
+          <span>Sağlık Görevleri</span>
+          <strong id="stat-saglik">0</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" aria-label="Odak Süresi Hesaplayıcı">
+      <h2>Tahmini Odak Süresi Hesaplayıcı</h2>
+      <p class="alt-aciklama">Görev başına ortalama süreyi girerek toplam süreyi hesapla.</p>
+      <form id="odak-form" class="inline-form" novalidate>
+        <input type="number" id="gorev-adedi" min="1" placeholder="Görev sayısı (örn: 4)">
+        <input type="number" id="dakika-basi" min="1" placeholder="Görev başı dk (örn: 25)">
+        <button type="submit" class="btn">Hesapla</button>
+      </form>
+      <p id="odak-sonuc" class="mesaj" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Günlük Hedef</strong>
+        <p>Kişisel görev ve hedef takip uygulaması.</p>
+      </div>
+      <div>
+        <p>Web Programlama Dönem Sonu Projesi</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Günlük Hedef | Tamamlananlar</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">Günlük Hedef</a>
+      <nav aria-label="Ana Menü">
+        <ul class="nav-list">
+          <li><a href="index.html">Görevler</a></li>
+          <li><a href="tamamlananlar.html" class="active">Tamamlananlar</a></li>
+          <li><a href="istatistik.html">İstatistik</a></li>
+          <li><a href="hakkinda.html">Hakkında</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <button type="button" id="tema-btn" class="tema-btn">Koyu Mod</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <div class="hero-ust">
+        <div>
+          <h1>Tamamlanan Hedefler</h1>
+          <p class="alt-aciklama">Bitirdiğin görevleri inceleyebilir, yeniden aktif edebilir veya temizleyebilirsin.</p>
+        </div>
+        <button type="button" id="tamamlanan-temizle-btn" class="btn-ikincil">Tümünü Temizle</button>
+      </div>
+    </section>
+
+    <section class="panel" aria-label="Tamamlanan Görev Listesi">
+      <ul id="tamamlanan-listesi" class="gorev-listesi"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Günlük Hedef</strong>
+        <p>Kişisel görev ve hedef takip uygulaması.</p>
+      </div>
+      <div>
+        <p>Web Programlama Dönem Sonu Projesi</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

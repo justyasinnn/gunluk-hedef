@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Günlük Hedef | İletişim</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">Günlük Hedef</a>
+      <nav aria-label="Ana Menü">
+        <ul class="nav-list">
+          <li><a href="index.html">Görevler</a></li>
+          <li><a href="tamamlananlar.html">Tamamlananlar</a></li>
+          <li><a href="istatistik.html">İstatistik</a></li>
+          <li><a href="hakkinda.html">Hakkında</a></li>
+          <li><a href="iletisim.html" class="active">İletişim</a></li>
+        </ul>
+      </nav>
+      <button type="button" id="tema-btn" class="tema-btn">Koyu Mod</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h1>İletişim ve Geri Bildirim</h1>
+      <p class="alt-aciklama">Öneri veya geri bildirim bırakmak için aşağıdaki formu doldurabilirsin.</p>
+      <form id="iletisim-form" class="dikey-form" novalidate>
+        <label for="ad-soyad">Ad Soyad</label>
+        <input type="text" id="ad-soyad" placeholder="Adınız ve soyadınız">
+
+        <label for="eposta">E-posta</label>
+        <input type="email" id="eposta" placeholder="ornek@mail.com">
+
+        <label for="mesaj">Mesaj</label>
+        <textarea id="mesaj" rows="4" placeholder="Görüş veya önerinizi yazın (en az 10 karakter)..."></textarea>
+
+        <button type="submit" class="btn">Gönder</button>
+      </form>
+      <p id="iletisim-mesaj" class="mesaj" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Günlük Hedef</strong>
+        <p>Kişisel görev ve hedef takip uygulaması.</p>
+      </div>
+      <div>
+        <p>Web Programlama Dönem Sonu Projesi</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

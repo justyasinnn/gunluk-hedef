@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Günlük Hedef | Görevler</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">Günlük Hedef</a>
+      <nav aria-label="Ana Menü">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active">Görevler</a></li>
+          <li><a href="tamamlananlar.html">Tamamlananlar</a></li>
+          <li><a href="istatistik.html">İstatistik</a></li>
+          <li><a href="hakkinda.html">Hakkında</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <button type="button" id="tema-btn" class="tema-btn">Koyu Mod</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <section class="panel" aria-label="Günün Önerisi">
+      <div class="hero-ust">
+        <div>
+          <h2>Günün Motivasyon ve Odak Notu</h2>
+          <p id="api-not" class="alt-aciklama">Öneri yükleniyor...</p>
+        </div>
+        <button type="button" id="api-yenile-btn" class="btn-ikincil">Yeni Not Getir</button>
+      </div>
+    </section>
+      <div class="hero-ust">
+        <div>
+          <h1>Günlük Görev ve Hedef Paneli</h1>
+          <p class="alt-aciklama">Günlük hedeflerini planla, filtrele ve ilerlemeni takip et.</p>
+        </div>
+        <div class="ozet-kutu">
+          <p>İlerleme: <strong id="tamamlanan-sayisi">0</strong> / <strong id="toplam-sayisi">0</strong> (<span id="yuzde-oran">0%</span>)</p>
+          <button type="button" id="tamamlanan-temizle-btn" class="btn-ikincil">Tamamlananları Sil</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" aria-label="Yeni Görev Ekle">
+      <h2>Yeni Görev Ekle</h2>
+      <form id="gorev-form" class="inline-form" novalidate>
+        <input type="text" id="gorev-baslik" placeholder="Örn: Proje raporunu tamamla">
+        <select id="gorev-kategori">
+          <option value="Ders">Ders</option>
+          <option value="Kisisel">Kişisel</option>
+          <option value="Saglik">Sağlık</option>
+        </select>
+        <button type="submit" class="btn">Ekle</button>
+      </form>
+      <p id="gorev-uyari" class="mesaj hata" aria-live="polite"></p>
+    </section>
+
+    <section class="panel" aria-label="Filtre ve Liste">
+      <div class="liste-ust">
+        <div class="filtre-bar">
+          <button type="button" class="btn filtre-btn active" data-filtre="Tumu">Tümü</button>
+          <button type="button" class="btn filtre-btn" data-filtre="Ders">Ders</button>
+          <button type="button" class="btn filtre-btn" data-filtre="Kisisel">Kişisel</button>
+          <button type="button" class="btn filtre-btn" data-filtre="Saglik">Sağlık</button>
+        </div>
+        <input type="search" id="arama-kutu" class="arama-kutu" placeholder="Görev ara...">
+      </div>
+      <ul id="gorev-listesi" class="gorev-listesi"></ul>
+    </section>
+  </main>
+
+<footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Günlük Hedef</strong>
+        <p>Kişisel görev ve hedef takip uygulaması.</p>
+      </div>
+      <div>
+        <p>Hazırlayan: <strong>Yasin Uzun</strong> (241130012)</p>
+        <p>Web Programlama Dönem Sonu Projesi</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
